@@ -1,0 +1,23 @@
+{
+  "name": "tree-sitter-zephyr",
+  "version": "0.1.0",
+  "description": "Zephyr grammar for tree-sitter",
+  "main": "bindings/node",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "tree-sitter-cli": "^0.25.10"
+  },
+  "tree-sitter": [
+    {
+      "scope": "source.zephyr",
+      "file-types": [
+        "zph"
+      ],
+      "injection-regex": "zephyr"
+    }
+  ],
+  "allowScripts": {
+    "tree-sitter-cli@0.25.10": true
+  }
+}
