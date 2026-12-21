@@ -1,0 +1,12 @@
+id = "zephyr"
+name = "Zephyr"
+version = "0.1.0"
+schema_version = 1
+authors = ["DeyanM1"]
+description = "Syntax highlighting for the Zephyr programming language."
+repository = "https://github.com/DeyanM1/ZephyrSyntaxZed"
+languages = ["languages/zephyr"]
+
+[grammars.zephyr]
+repository = "https://github.com/DeyanM1/ZephyrSyntaxZed"
+rev = "f6695d28999eccf38f2a015a14426fd54c4a9e0d"
