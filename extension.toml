@@ -9,4 +9,4 @@ languages = ["languages/zephyr"]
 
 [grammars.zephyr]
 repository = "https://github.com/DeyanM1/ZephyrSyntaxZed"
-rev = "f6695d28999eccf38f2a015a14426fd54c4a9e0d"
+rev = "450fcf1c122366f2511b752d1b4a4604cf94ecda"
