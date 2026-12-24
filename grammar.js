@@ -62,7 +62,19 @@ module.exports = grammar({
       alias("'", $.quote),
     ),
 
-    variable_reference_content: $ => repeat1(/[^'<>\n]+/),
+    variable_reference_content: $ => repeat1(choice(
+      $.variable_index,
+      /[^'<>\n]+/,
+    )),
+
+    variable_index: $ => seq(
+      "<",
+      repeat1(choice(
+        $.variable_reference,
+        /[^'<>\n]+/,
+      )),
+      ">",
+    ),
 
     expression: $ => seq(
       "(",

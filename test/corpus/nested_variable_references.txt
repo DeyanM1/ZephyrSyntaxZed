@@ -1,0 +1,71 @@
+==================
+Nested variable references
+==================
+simple ? w:'myList';
+numeric ? w:'myList<2>';
+variable ? w:'myList<'index'>';
+deep ? w:'var1<'var2<'var3<'var4'>'>'>';
+---
+
+(source_file
+  (command
+    (identifier)
+    (use_marker)
+    (identifier)
+    (argument_list
+      (argument
+        (variable_reference
+          (quote)
+          (variable_reference_content)
+          (quote)))))
+  (command
+    (identifier)
+    (use_marker)
+    (identifier)
+    (argument_list
+      (argument
+        (variable_reference
+          (quote)
+          (variable_reference_content
+            (variable_index))
+          (quote)))))
+  (command
+    (identifier)
+    (use_marker)
+    (identifier)
+    (argument_list
+      (argument
+        (variable_reference
+          (quote)
+          (variable_reference_content
+            (variable_index
+              (variable_reference
+                (quote)
+                (variable_reference_content)
+                (quote))))
+          (quote)))))
+  (command
+    (identifier)
+    (use_marker)
+    (identifier)
+    (argument_list
+      (argument
+        (variable_reference
+          (quote)
+          (variable_reference_content
+            (variable_index
+              (variable_reference
+                (quote)
+                (variable_reference_content
+                  (variable_index
+                    (variable_reference
+                      (quote)
+                      (variable_reference_content
+                        (variable_index
+                          (variable_reference
+                            (quote)
+                            (variable_reference_content)
+                            (quote))))
+                      (quote))))
+                (quote))))
+          (quote))))))

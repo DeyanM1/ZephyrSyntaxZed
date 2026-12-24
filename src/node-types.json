@@ -198,6 +198,21 @@
     "fields": {}
   },
   {
+    "type": "variable_index",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "variable_reference",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
     "type": "variable_reference",
     "named": true,
     "fields": {},
@@ -219,7 +234,17 @@
   {
     "type": "variable_reference_content",
     "named": true,
-    "fields": {}
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "variable_index",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": " ",
