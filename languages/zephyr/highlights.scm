@@ -1,11 +1,19 @@
 (comment) @comment
 
-(variable_reference) @function
+(variable_reference) @variable
 (escape_sequence) @string.escape
 (number) @number
+(boolean) @boolean
+(string) @string
+(string_content) @string
+(bare_text) @string
+(type) @type
 
 (define_marker) @constant.builtin
-(use_marker) @string
+(use_marker) @keyword
+
+(command
+  name: (identifier) @variable)
 
 ((command
   base: (define_marker)
@@ -14,22 +22,6 @@
 ((command
   base: (use_marker)
   function: (identifier) @keyword))
-
-(argument
-  (bare_text) @number)
-
-(argument
-  (identifier) @number)
-
-(argument
-  (type) @number)
-
-(argument
-  (boolean) @number)
-
-(argument
-  (string
-    (string_content) @number))
 
 [
   ":"
@@ -56,6 +48,3 @@
 ((command
   name: (identifier) @constant.builtin)
   (#eq? @constant.builtin "__"))
-
-(command
-  name: (identifier) @variable)

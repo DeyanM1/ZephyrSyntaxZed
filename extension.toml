@@ -1,8 +1,8 @@
 id = "zephyr"
 name = "Zephyr"
-version = "0.1.0"
+version = "1.0.0"
 schema_version = 1
-authors = ["DeyanM1"]
+authors = ["Deyan Markov"]
 description = "Syntax highlighting for the Zephyr programming language."
 repository = "https://github.com/DeyanM1/ZephyrSyntaxZed"
 languages = ["languages/zephyr"]
